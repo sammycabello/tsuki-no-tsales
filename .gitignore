@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.neon
+
+# AI / Agent & local tooling
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.gemini/
+.agent/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local media uploads (served from Neon Object Storage in the cloud)
+uploads/
+
+# OS & editor files
+.DS_Store
+DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*

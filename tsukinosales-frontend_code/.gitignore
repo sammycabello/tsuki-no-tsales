@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# AI / Agent & local tooling
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.gemini/
+.agent/
+
+# Dependencies & Next.js build
+node_modules/
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# OS & editor files
+.DS_Store
+DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*

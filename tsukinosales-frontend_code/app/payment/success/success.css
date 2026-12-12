@@ -1,0 +1,105 @@
+.payment-container {
+    max-width: 640px;
+    margin: 28px auto 60px;
+    padding: 0 20px;
+}
+
+.success-card,
+.error-card,
+.cancel-card,
+.loading-state {
+    border: 1px solid #c1c1c1;
+    background: #ffffff;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.success-icon,
+.error-icon,
+.cancel-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.success-card h1,
+.cancel-card h1 {
+    font-style: italic;
+    font-weight: 700;
+    font-size: 28px;
+    color: #1c10cf;
+    margin-bottom: 8px;
+}
+
+.error-card h2 {
+    color: #d83169;
+    margin-bottom: 8px;
+}
+
+.order-details,
+.next-steps,
+.order-info,
+.message-box {
+    text-align: left;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #c1c1c1;
+}
+
+.order-details h2,
+.next-steps h3 {
+    font-size: 20px;
+    color: #d83169;
+    margin-bottom: 10px;
+}
+
+.order-info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.info-row .label {
+    font-weight: 700;
+}
+
+.next-steps ul,
+.message-box ul {
+    list-style: disc;
+    padding-left: 22px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.button-group {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.view-orders-btn,
+.back-to-cart-btn {
+    padding: 8px 18px;
+    background: #1c10cf;
+    color: #ffffff;
+    border: 1px solid #000000;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.continue-shopping-btn {
+    padding: 8px 18px;
+    background: #ffffff;
+    color: #1c10cf;
+    border: 1px solid #000000;
+    font-weight: 700;
+    text-decoration: none;
+}

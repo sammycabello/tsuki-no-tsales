@@ -1,0 +1,48 @@
+.tnt-footer {
+    background: #fbfbfb;
+    border-top: 1px solid #e2e2e2;
+    padding: 50px 0 90px;
+    color: #1c10cf;
+    font-size: 18px;
+}
+
+.tnt-footer a {
+    color: #1c10cf;
+    text-decoration: underline;
+}
+
+.tnt-footer-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.tnt-footer-col {
+    flex: 1 1 260px;
+    max-width: 380px;
+}
+
+.tnt-footer-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1c10cf;
+}
+
+.tnt-footer-note {
+    font-size: 16px;
+    line-height: 1.45;
+    margin-bottom: 14px;
+    color: #1c10cf;
+}
+
+.tnt-footer-copy {
+    font-size: 14px;
+    color: #1c10cf;
+}
+
+.tnt-footer-list {
+    list-style: disc;
+    padding-left: 22px;
+    line-height: 1.65;
+}

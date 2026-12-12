@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.neon
+
+# AI / Agent & local tooling
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.gemini/
+.agent/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Neon CLI node tooling
+node_modules/
+
+# Local media uploads (stored in Neon Object Storage `visuals` bucket)
+uploads/
+
+# OS & editor files
+.DS_Store
+DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

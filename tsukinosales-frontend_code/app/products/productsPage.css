@@ -1,0 +1,39 @@
+.tnt-products-page {
+    padding-top: 4px;
+}
+
+.tnt-filters-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+}
+
+.tnt-input,
+.tnt-select {
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+    padding: 6px 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.tnt-input {
+    min-width: 260px;
+}
+
+.tnt-center-msg {
+    text-align: center;
+    padding: 40px 16px;
+}
+
+.tnt-results-count {
+    text-align: center;
+    margin-top: 38px;
+    font-size: 16px;
+    color: #555555;
+    font-style: italic;
+}

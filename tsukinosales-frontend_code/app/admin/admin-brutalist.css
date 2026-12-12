@@ -1,0 +1,475 @@
+/* Unified brutalist 90s/2000s stylesheet for all Admin & Delivery pages */
+
+.admin-dashboard,
+.admin-products-container,
+.admin-categories-container,
+.admin-orders-container,
+.admin-register-container,
+.delivery-dashboard,
+.form-container,
+.product-form-container {
+    padding: 12px 0 50px;
+}
+
+.dashboard-header,
+.page-header,
+.admin-header,
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid #c1c1c1;
+}
+
+.dashboard-header h1,
+.page-header h1,
+.admin-header h1,
+.form-header h1 {
+    font-style: italic;
+    font-weight: 700;
+    font-size: 30px;
+    color: #1c10cf;
+    margin-bottom: 4px;
+}
+
+.dashboard-header p,
+.page-header p,
+.admin-header p,
+.form-header p {
+    font-size: 17px;
+    color: #000000;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin-bottom: 36px;
+}
+
+.stat-card {
+    border: 1px solid #c1c1c1;
+    background: #ffffff;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stat-icon {
+    font-size: 20px;
+    color: #d83169;
+    font-weight: 700;
+}
+
+.stat-info h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.1;
+}
+
+.stat-info p {
+    font-size: 16px;
+    color: #555555;
+}
+
+.stat-link {
+    margin-top: 4px;
+    color: #1c10cf;
+    text-decoration: underline;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* Quick Actions */
+.quick-actions h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #d83169;
+    text-decoration: underline;
+    margin-bottom: 16px;
+}
+
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+}
+
+.action-card {
+    border: 1px solid #000000;
+    background: #ffffff;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: #1c10cf;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 700;
+}
+
+.action-card:hover {
+    background: #f2f2ff;
+    opacity: 1;
+}
+
+.action-card span {
+    color: #d83169;
+    font-size: 18px;
+}
+
+/* Search & Filter bars */
+.search-bar,
+.filter-section {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+    padding: 7px 12px;
+    font-size: 16px;
+    min-width: 260px;
+    outline: none;
+}
+
+.filter-btn {
+    padding: 6px 14px;
+    background: #ffffff;
+    color: #1c10cf;
+    border: 1px solid #000000;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.filter-btn.active {
+    background: #eeeeff;
+    text-decoration: underline;
+}
+
+/* Tables */
+.products-table-wrapper,
+.orders-table-wrapper,
+.categories-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #c1c1c1;
+    background: #ffffff;
+}
+
+.products-table,
+.orders-table,
+.categories-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.products-table th,
+.products-table td,
+.orders-table th,
+.orders-table td,
+.categories-table th,
+.categories-table td {
+    border-bottom: 1px solid #c1c1c1;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+.products-table th,
+.orders-table th,
+.categories-table th {
+    background: #fbfbfb;
+    font-weight: 700;
+    color: #000000;
+}
+
+.product-thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border: 1px solid #c1c1c1;
+}
+
+.product-name-cell {
+    font-weight: 700;
+    color: #d83169;
+}
+
+.empty-row {
+    text-align: center !important;
+    padding: 28px !important;
+    font-style: italic;
+    color: #555555;
+}
+
+/* Badges & Action Buttons */
+.stock-badge,
+.status-badge {
+    display: inline-block;
+    border: 1px solid #000000;
+    padding: 2px 8px;
+    font-size: 14px;
+    font-weight: 700;
+    background: #fbfbfb;
+}
+
+.low-stock,
+.status-cancelled {
+    color: #d83169;
+    border-color: #d83169;
+}
+
+.status-delivered {
+    color: #1c10cf;
+    border-color: #1c10cf;
+}
+
+.actions-cell {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.add-product-btn,
+.add-category-btn,
+.submit-btn,
+.primary-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #3e32ed;
+    color: #ffffff;
+    border: 1px solid #000000;
+    font-weight: 700;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.add-product-btn:hover,
+.add-category-btn:hover,
+.submit-btn:hover,
+.primary-btn:hover {
+    background: #2f24d4;
+    opacity: 1;
+}
+
+.edit-btn,
+.action-btn,
+.back-btn,
+.cancel-btn,
+.retry-btn {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #ffffff;
+    color: #1c10cf;
+    border: 1px solid #000000;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.delete-btn,
+.confirm-delete-btn,
+.action-btn.cancelled {
+    padding: 5px 12px;
+    background: #ffffff;
+    color: #d83169;
+    border: 1px solid #d83169;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.confirm-delete-btn {
+    background: #d83169;
+    color: #ffffff;
+}
+
+.stats-footer {
+    margin-top: 16px;
+    font-size: 16px;
+    color: #555555;
+    font-style: italic;
+}
+
+/* Forms inside Admin */
+.product-form,
+.category-form,
+.register-form,
+.admin-form {
+    max-width: 620px;
+    border: 1px solid #c1c1c1;
+    background: #ffffff;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+    padding: 8px 10px;
+    font-size: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.image-preview img {
+    max-width: 180px;
+    border: 1px solid #c1c1c1;
+    margin-top: 8px;
+}
+
+/* Categories grid in admin */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    border: 1px solid #c1c1c1;
+    background: #ffffff;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.category-card h3 {
+    color: #d83169;
+    font-size: 20px;
+}
+
+.category-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+/* Alerts & Modals */
+.error-alert {
+    border: 1px solid #d83169;
+    background: #fff1f6;
+    color: #d83169;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    gap: 8px;
+}
+
+.success-alert {
+    border: 1px solid #1c10cf;
+    background: #f2f2ff;
+    color: #1c10cf;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    gap: 8px;
+}
+
+.loading-state,
+.error-container,
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    border: 1px solid #c1c1c1;
+    background: #fbfbfb;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 20px;
+}
+
+.modal-content {
+    background: #ffffff;
+    border: 1px solid #000000;
+    max-width: 460px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 4px 4px 0 #000000;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #c1c1c1;
+    margin-bottom: 14px;
+}
+
+.modal-header h2 {
+    font-size: 22px;
+    color: #d83169;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+}
+
+.modal-body {
+    margin-bottom: 18px;
+}
+
+.warning-text {
+    color: #d83169;
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+@media (max-width: 720px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
