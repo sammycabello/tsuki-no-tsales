@@ -2,6 +2,8 @@
 
 An end-of-year online garage sale where negative feelings and personal roadblocks are turned into used objects you can browse, add to a cart, and buy. Built with a brutalist 90s/2000s HTML storefront backed by a full e-commerce API.
 
+<video src="./tsuki-no-tsales-explainer.mp4" controls width="100%"></video>
+
 ## Stack
 
 - **Backend:** FastAPI, SQLModel, async SQLAlchemy, Alembic, `asyncpg`, Argon2 (`pwdlib`), PyJWT, Stripe Checkout, `boto3`
